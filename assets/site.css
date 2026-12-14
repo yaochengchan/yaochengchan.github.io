@@ -266,6 +266,11 @@ section.block.tight { padding: 56px 0; }
 .tldr h4 { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin-bottom: 8px; }
 .tldr p { font-size: 0.97rem; color: var(--ink-2); margin: 0; }
 @media (max-width: 760px) { .tldr { grid-template-columns: 1fr; } }
+.decision { display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: start; margin: 24px 0 0; padding: 18px 22px; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: var(--radius-sm); }
+.decision .when { font-family: var(--mono); font-size: 0.78rem; color: var(--accent-ink); white-space: nowrap; padding-top: 2px; }
+.decision h4 { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-ink); font-weight: 500; margin: 0 0 6px; }
+.decision p { margin: 0; font-size: 0.97rem; color: var(--ink); }
+@media (max-width: 760px) { .decision { grid-template-columns: 1fr; gap: 8px; } }
 
 .prose { padding: 24px 0 40px; }
 .prose section { padding: 44px 0 8px; }
