@@ -388,3 +388,35 @@ table.compare { width: 100%; border-collapse: collapse; margin: 20px 0; font-siz
 .mood.mid::before { background: #d97706; }
 .mood.high::before { background: #16a34a; }
 .j-note { font-size: 0.84rem; color: var(--muted); margin-top: 12px; }
+
+/* ---------- Skim-friendly case studies ---------- */
+.case-hero { padding-bottom: 8px; }
+.tldr { margin-top: 20px; }
+.tldr div:last-child p { color: var(--ink); font-size: 1.04rem; font-weight: 500; }
+.decision p { font-size: 1.02rem; }
+.facts { margin-top: 24px; }
+.fact { padding: 14px 20px; }
+.cover-after { margin-top: 28px; }
+.cover-after img, .cover-after video { max-height: 440px; }
+.case-layout { display: grid; grid-template-columns: minmax(0, var(--read)) 220px; gap: 56px; justify-content: space-between; align-items: start; }
+.toc { position: sticky; top: 96px; padding: 68px 0 0; font-size: 0.9rem; }
+.toc p { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+.toc ol { list-style: none; padding: 0; margin: 0; border-left: 1px solid var(--line); }
+.toc a { display: block; padding: 6px 0 6px 14px; margin-left: -1px; border-left: 2px solid transparent; color: var(--muted); text-decoration: none; line-height: 1.35; }
+.toc a:hover { color: var(--ink); }
+.toc a.on { color: var(--accent-ink); border-left-color: var(--accent); font-weight: 600; }
+@media (max-width: 1000px) { .case-layout { grid-template-columns: minmax(0, 1fr); } .toc { display: none; } }
+.prose h2[id] { scroll-margin-top: 88px; }
+.more-pubs summary { cursor: pointer; padding: 12px 0; font-weight: 600; font-size: 0.93rem; color: var(--accent-ink); }
+.more-pubs .pubs li:first-child { border-top: 0; }
+
+/* ---------- Compact homepage cards ---------- */
+.work-card .media { min-height: 230px; }
+.work-card .body { padding: 26px 30px; }
+.work-card h3 { font-size: 1.35rem; }
+.work-card .result { font-size: 1rem; font-weight: 500; margin-top: 14px; }
+.work-card .more { margin-top: 14px; }
+@media (min-width: 761px) {
+  .work-card .media { position: relative; min-height: 0; }
+  .work-card .media img { position: absolute; inset: 0; }
+}

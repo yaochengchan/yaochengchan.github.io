@@ -40,29 +40,30 @@
     <h1>When can a cheap video study stand in for an expensive field test?</h1>
     <p class="lede">A research framework that lets teams use fast, cheap video studies to rule out weak designs and plan the field test that follows.</p>
   </header>
-  <div class="cover"><img src="/assets/img/video2.jpg" alt="Quadruped robot at a doorway with a speech bubble asking a passerby to open the door"></div>
-  <dl class="facts"><div class="fact"><dt>My role</dt><dd>Co-author: methodology and experimental validation</dd></div><div class="fact"><dt>Team</dt><dd>UT Austin (Hauser, Modak, Biswas, Hart)</dd></div><div class="fact"><dt>Scale</dt><dd>Online N = 128+, plus field deployment</dd></div><div class="fact"><dt>Methods</dt><dd>Between- and within-subjects design, power analysis, mixed methods</dd></div><div class="fact"><dt>Tools</dt><dd>G*Power, SPSS, R, Qualtrics</dd></div><div class="fact"><dt>Output</dt><dd>Framework published at RO-MAN 2024, plus an open dataset</dd></div></dl>
   <div class="tldr">
   <div><h4>The problem</h4><p>Field tests with real robots are slow and costly. Video studies are fast, but nobody knew when you could trust them.</p></div>
   <div><h4>What I did</h4><p>Co-developed a framework that links video studies to a specific field setting, then used variability from the online data to size the field study.</p></div>
   <div><h4>The result</h4><p>Video matched the direction of real-world reactions but overestimated how much attention people pay, so teams now know what video can and can't tell them.</p></div>
 </div>
   <div class="decision"><span class="when">2023 – 2025</span><div><h4>Key decision &amp; impact</h4><p>Rather than guessing how many field participants we needed, we sized the field study from the variability in the online data (95% power), and used video only to narrow the design options. I applied the framework directly in my dissertation, and the paper has been cited about 15 times.</p></div></div>
+  <dl class="facts"><div class="fact"><dt>My role</dt><dd>Co-author: methodology and experimental validation</dd></div><div class="fact"><dt>Team</dt><dd>UT Austin (Hauser, Modak, Biswas, Hart)</dd></div><div class="fact"><dt>Scale</dt><dd>Online N = 128+, plus field deployment</dd></div><div class="fact"><dt>Methods</dt><dd>Between- and within-subjects design, power analysis, mixed methods</dd></div><div class="fact"><dt>Tools</dt><dd>G*Power, SPSS, R, Qualtrics</dd></div><div class="fact"><dt>Output</dt><dd>Framework published at RO-MAN 2024, plus an open dataset</dd></div></dl>
+  <div class="cover cover-after"><img src="/assets/img/video2.jpg" alt="Quadruped robot at a doorway with a speech bubble asking a passerby to open the door"></div>
+  <div class="case-layout">
   <article class="prose read">
     
 <section>
-  <h2>The problem</h2>
+  <h2 id="the-problem">The problem</h2>
   <p>Every team testing physical products faces the same trade-off: <b>speed versus realism</b>. In-person tests of robots, hardware interfaces or spatial computing are slow, complex and expensive. Online video studies and digital prototypes are fast and scale easily, but you can't be sure the results will hold in the real world.</p>
   <p>Without a principled way to connect the two, teams either over-invest in field tests or ship decisions based on lab results that don't hold up.</p>
 </section>
 
 <section>
-  <h2>My role</h2>
+  <h2 id="my-role">My role</h2>
   <p>I co-developed the methodology with colleagues at UT Austin and led the experimental validation: study design, power analysis, and analysis of the online and field data.</p>
 </section>
 
 <section>
-  <h2>The framework</h2>
+  <h2 id="the-framework">The framework</h2>
   <p>Vid2Real links video studies to a specific real-world setting, so the cheap test is designed from the start to predict the expensive one.</p>
   <div class="flow">
     <div><span class="k">Stage 1</span><h4>Scope the field</h4><p>Define the real location, how people move through it, the lighting and the edge cases <i>before</i> filming anything.</p></div>
@@ -73,7 +74,7 @@
 </section>
 
 <section>
-  <h2>Validating it</h2>
+  <h2 id="validating-it">Validating it</h2>
   <p>We tested the framework with a two-part study of how pedestrians react to a mobile robot using its baseline walking behavior versus expressive body language and spoken requests.</p>
   <ul>
     <li><b>Online video study (N = 128+):</b> a controlled between-subjects experiment measuring perceived social intelligence, how lifelike the robot seemed, and whether people intended to comply with its requests. Expressive movement showed significant effects, which gave us the numbers to size a live study with 95% power.</li>
@@ -83,16 +84,18 @@
 </section>
 
 <section>
-  <h2>Guidance for research teams</h2>
+  <h2 id="guidance">Guidance for research teams</h2>
   <div class="guides"><div class="guide"><span class="n">01</span><h4>Use video to rule out weak options</h4><p>Don't take a large set of untested variants into an expensive field trial. Use matched video studies to narrow down to the two or three strongest.</p></div><div class="guide"><span class="n">02</span><h4>Size the field study from the online data</h4><p>Field studies in shared spaces usually need a different group of participants for each condition. Use the variability measured online to calculate the minimum sample size you need.</p></div><div class="guide"><span class="n">03</span><h4>Match the camera to the real point of view</h4><p>How you film shapes the results. A first-person view predicts personal discomfort and how close people are willing to get, while an onlooker's view inflates how sociable the robot seems.</p></div></div>
 </section>
 
     <section>
-      <h2>Related publications</h2>
+      <h2 id="publications">Related publications</h2>
       <ul class="pubs"><li><span class="t">Vid2Real HRI: Align Video-Based HRI Study Designs with Real-World Settings</span><span class="v">IEEE RO-MAN 2024 — <a href="https://arxiv.org/abs/2403.15798" target="_blank" rel="noopener">Read</a></span></li><li><span class="t">Community Embedded Robotics: Vid2Real Online Video Dataset</span><span class="v">Texas Data Repository, 2024 (open dataset) — <a href="https://vid2real.github.io/vid2realHRI" target="_blank" rel="noopener">Read</a></span></li><li><span class="t">Shaping Perceptions of Robots With Video Vantages</span><span class="v">ACM/IEEE HRI 2025 — <a href="https://doi.org/10.1109/HRI61500.2025.10974252" target="_blank" rel="noopener">Read</a></span></li></ul>
     </section>
     <a class="next-case" href="/work/service-robot-personality/"><span>Next case study →</span><b>How much personality should a service robot (and its screen) have?</b></a>
   </article>
+  <aside class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#the-problem">The problem</a></li><li><a href="#my-role">My role</a></li><li><a href="#the-framework">The framework</a></li><li><a href="#validating-it">Validating it</a></li><li><a href="#guidance">Guidance</a></li><li><a href="#publications">Publications</a></li></ol></aside>
+  </div>
 </div>
 </main>
 <footer class="contact" id="contact">
@@ -127,6 +130,24 @@
     var h = document.querySelector('.site-header');
     function f() { h.classList.toggle('scrolled', window.scrollY > 8); }
     window.addEventListener('scroll', f, { passive: true }); f();
+  })();
+</script>
+<script>
+  // Highlights the current section in the side table of contents.
+  (function () {
+    var links = document.querySelectorAll('.toc a');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var map = {};
+    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          links.forEach(function (a) { a.classList.remove('on'); });
+          map[e.target.id] && map[e.target.id].classList.add('on');
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    Object.keys(map).forEach(function (id) { var el = document.getElementById(id); el && io.observe(el); });
   })();
 </script>
 </body>
