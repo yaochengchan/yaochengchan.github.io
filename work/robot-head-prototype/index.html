@@ -46,6 +46,20 @@
   <div><h4>The result</h4><p>Test setup went from hours to minutes, and pilots showed that pan and tilt alone are enough to show where the robot is looking.</p></div>
 </div>
   <div class="decision"><span class="when">2024 – 2026</span><div><h4>Key decision &amp; impact</h4><p>Instead of waiting months for autonomous gaze software, I tested the riskiest assumption first: do people read head movement as attention at all? The operator-driven rig cut study setup from hours to minutes and became the testbed for three papers: an ACM/IEEE HRI 2025 paper and two that followed, including my dissertation.</p></div></div>
+  <figure class="glance" aria-label="How the prototype evolved">
+    <p class="label">How the prototype evolved</p>
+    <div class="sflow">
+      <div class="node"><span class="k">v1 · Proof of concept</span><h4>Wooden plate on a pan-tilt base</h4><p>No eyes or face, to isolate motion. People still read where it was attending</p></div>
+      <span class="flow-arrow"><small>add a face</small><svg viewBox="0 0 40 14" aria-hidden="true"><path d="M0 7h36M30 1l7 6-7 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      <div class="node"><span class="k">v2 · CAD</span><h4>SolidWorks enclosure</h4><p>Non-functional camera housings used as eyes, light enough for the servos</p></div>
+      <span class="flow-arrow"><small>refine</small><svg viewBox="0 0 40 14" aria-hidden="true"><path d="M0 7h36M30 1l7 6-7 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      <div class="node"><span class="k">v3 · Final</span><h4>3D-printed binocular head</h4><p>Eye-like forms made the forward direction unmistakable</p></div>
+      <span class="flow-arrow"><svg viewBox="0 0 40 14" aria-hidden="true"><path d="M0 7h36M30 1l7 6-7 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      <div class="node out"><span class="k">Outcome</span><h4>Testbed for three papers</h4><p>An HRI 2025 paper and two that followed, including my dissertation</p></div>
+    </div>
+    <div class="turn" style="--span: 100%"><div><b>Key decision:</b> an operator-driven puppet instead of waiting for autonomy software. Test setup went from hours to minutes.</div></div>
+    <div class="takeaways"><span class="k">Takeaways</span><span class="chip">Pan and tilt are enough</span><span class="chip">Eye shapes show direction</span><span class="chip">Test people before building autonomy</span></div>
+  </figure>
   <dl class="facts"><div class="fact"><dt>My role</dt><dd>Hardware and system prototyping, Python control, user pilots; CAD with an industrial design colleague</dd></div><div class="fact"><dt>Collaborators</dt><dd>Carnegie Mellon University (Howie Wang, Dr. Nikolas Martelaro)</dd></div><div class="fact"><dt>Scope</dt><dd>MVP testbed for real-time remote control and behavior testing</dd></div><div class="fact"><dt>Methods</dt><dd>Iterative prototyping, Wizard-of-Oz pilots</dd></div><div class="fact"><dt>Tools</dt><dd>SolidWorks, 3D printing, Python</dd></div><div class="fact"><dt>Hardware</dt><dd>Raspberry Pi, Dynamixel servos</dd></div></dl>
   <div class="cover cover-after"><figure><video src="/assets/img/prototype_head.mp4" poster="/assets/img/prototype_head_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Robot head mirroring an operator&#x27;s movements in real time"></video></figure></div>
   <div class="case-layout">
@@ -101,6 +115,7 @@
     <a class="next-case" href="/work/vid2real/"><span>Next case study →</span><b>When can a cheap video study stand in for an expensive field test?</b></a>
   </article>
   <aside class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#the-problem">The problem</a></li><li><a href="#my-role">My role</a></li><li><a href="#key-decision">Key decision</a></li><li><a href="#three-iterations">Three iterations</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#outcome">Outcome</a></li><li><a href="#publications">Publications</a></li></ol></aside>
+  <aside class="rail" aria-label="Key numbers"><p class="label">Key numbers</p><div class="kstat"><b>2</b><span>axes of motion: pan and tilt</span></div><div class="kstat"><b>3</b><span>hardware iterations</span></div><div class="kstat"><b>hrs → min</b><span>time to prepare a user test</span></div><div class="kstat"><b>3</b><span>papers built on the rig</span></div></aside>
   </div>
 </div>
 </main>
